@@ -15,6 +15,14 @@ format:
     include-after-body: animate.html
 callout-appearance: simple
 bibliography: citations.bib
+pagetitle: "Reconciliation of structured time series forecasts with graphs"
+date: 2023-09-08
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "IIF Reconciliation Workshop"
+  event-place: "Prato, Italy"
+slides-hub:
+  slug: prato2023
 ---
 
 ```{r}
