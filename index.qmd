@@ -21,7 +21,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "IIF Reconciliation Workshop"
   event-place: "Prato, Italy"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: prato2023
 ---
 
